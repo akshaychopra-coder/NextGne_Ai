@@ -1,0 +1,7 @@
+# Day 14: Model Evaluation
+
+**Objective:** Learn how to assess a model’s prediction performance.
+
+- Reviewed common classification measures, including accuracy, precision, recall and F1-score.
+- Practiced comparing predicted labels with actual labels.
+- Learned how a confusion matrix summarizes correct and incorrect predictions.
