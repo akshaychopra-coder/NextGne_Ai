@@ -1,0 +1,7 @@
+# Day 13: Linear, Ridge and Lasso Regression
+
+**Objective:** Understand regression models and how regularization can help control model complexity.
+
+- Practiced fitting a Linear Regression model and generating predictions.
+- Learned how Ridge Regression reduces the effect of large coefficients.
+- Studied how Lasso Regression can reduce less useful coefficients and compared the models.
