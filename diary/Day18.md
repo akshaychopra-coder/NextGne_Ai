@@ -1,0 +1,7 @@
+# Day 18: Hyperparameter Tuning
+
+**Objective:** Learn how to search for model settings that improve performance.
+
+- Studied the difference between model parameters and hyperparameters.
+- Used Grid Search with cross-validation to compare Decision Tree settings.
+- Explored parameter search for Random Forest and reviewed the best settings.
