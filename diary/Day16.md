@@ -1,0 +1,7 @@
+# Day 16: Feature Selection Methods
+
+**Objective:** Learn how to identify useful features and reduce irrelevant information.
+
+- Studied filter methods such as variance threshold, correlation, Chi-Square, mutual information and ANOVA.
+- Compared feature scores to understand their relationship with the target.
+- Reviewed how feature selection can support simpler, more interpretable models.
