@@ -1,0 +1,7 @@
+# Day 15: Data Preparation for Machine Learning
+
+**Objective:** Understand the preparation needed before training a machine learning model.
+
+- Reviewed how to separate input features from the target label.
+- Studied basic handling of categorical data and numerical feature scaling.
+- Practiced splitting data into training and testing sets for evaluation.
